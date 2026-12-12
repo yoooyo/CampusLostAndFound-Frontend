@@ -1,38 +1,56 @@
-# campus-lost-found-vue
 
-This template should help get you started developing with Vue 3 in Vite.
+# Campus Lost & Found
 
-## Recommended IDE Setup
+## Project Information
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- Course: CSIS 3275 - Software Engineering
+- Student Name: Kuiyou Dong
+- Student ID: 300365373
 
-## Recommended Browser Setup
+## Project Description
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+Campus Lost & Found is a web application for college
+students to post, search, and manage lost and found items.
 
-## Customize configuration
+## Features
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+- User registration, login and logout
+- Post lost and found items
+- View item details
+- Search items by name
+- Filter items by category
+- View, edit and delete personal posts
+- Update item status
 
-## Project Setup
+## Technologies
 
-```sh
-npm install
-```
+- Frontend: Vue.js, JavaScript, HTML, CSS
+- Backend: Java, Spring Boot
+- Database: H2 Database
+- API: REST API and Axios
+- Version Control: Git and GitHub
 
-### Compile and Hot-Reload for Development
+## How to Run
 
-```sh
-npm run dev
-```
+### Backend
 
-### Compile and Minify for Production
+1. Clone the backend repository.
+2. Import the project into Eclipse as a Maven project.
+3. Run CampusLostAndFoundApplication.java.
+4. The backend runs on http://localhost:8080.
 
-```sh
-npm run build
-```
+### Frontend
+
+1. Clone the frontend repository.
+2. Open the project in VS Code.
+3. Run npm install.
+4. Run npm run dev.
+5. Open http://localhost:5173.
+
+## GitHub Repositories
+
+Frontend:
+https://github.com/yoooyo/CampusLostAndFound-Frontend
+
+Backend:
+https://github.com/yoooyo/CampusLostAndFound-Backend
